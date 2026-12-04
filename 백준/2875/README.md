@@ -4,7 +4,7 @@
 - 난이도: Bronze III
 - 문제: https://acmicpc.net/problem/2875
 - 언어: Java 8
-- 채점: 맞았습니다!! · 69ms · 12768KB
+- 채점: 맞았습니다!! · 77ms · 12764KB
 
 ## 문제 설명
 

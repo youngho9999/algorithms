@@ -26,8 +26,6 @@ public class Main {
         }
 
         int requiredGroup = (k-1) / 3 + 1;
-
-
         System.out.println(Math.max(0,maxGroup - requiredGroup));
     }
 
